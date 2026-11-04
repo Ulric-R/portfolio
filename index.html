@@ -9,29 +9,29 @@
 <body>
   <header class="site-header">
     <div class="brand">Ulric <span>Randrianiaina</span></div>
-    <button id="navToggle" class="nav-toggle">☰</button>
+    <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">EN</button>
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
     <nav id="mainNav">
-      <a href="#about">À propos</a>
-      <a href="#projects">Projets</a>
-      <a href="#skills">Compétences</a>
-      <a href="#contact">Contact</a>
+      <a href="#about" data-i18n="nav.about">À propos</a>
+      <a href="#projects" data-i18n="nav.projects">Projets</a>
+      <a href="#skills" data-i18n="nav.skills">Compétences</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
       <a href="https://github.com/Ulric-R" target="_blank">GitHub</a>
     </nav>
   </header>
 
   <main>
-    <!-- Hero -->
     <section class="hero section reveal">
       <div>
-        <p class="eyebrow">Étudiant en Génie Logiciel</p>
-        <h1>Développeur <span>Web &amp; Mobile</span></h1>
-        <p class="hero-text">Étudiant en Licence 3 Service Informatique aux Organisations (SIO), spécialisation Génie Logiciel à ESMIA Innovation. Je recherche un stage de 6 mois à partir de décembre 2026 en développement logiciel. Mes compétences couvrent le développement web, les bases de données, la programmation et la conception d’applications.</p>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Étudiant en Génie Logiciel</p>
+        <h1 data-i18n-html="hero.title">Développeur <span>Web &amp; Mobile</span></h1>
+        <p class="hero-text" data-i18n="hero.text">Étudiant en Licence 3 Service Informatique aux Organisations (SIO), spécialisation Génie Logiciel à ESMIA Innovation. Je recherche un stage de 6 mois à partir de décembre 2026 en développement logiciel. Mes compétences couvrent le développement web, les bases de données, la programmation et la conception d’applications.</p>
         <div class="hero-actions">
-          <a href="#projects" class="btn primary">Voir mes projets</a>
-          <a href="CV_RANDRIANIAINA_ULRIC.pdf" class="btn secondary" download aria-label="Télécharger le CV">Télécharger le CV</a>
-          <a href="#contact" class="btn secondary">Me contacter</a>
+          <a href="#projects" class="btn primary" data-i18n="hero.projects">Voir mes projets</a>
+          <a href="CV_RANDRIANIAINA_ULRIC.pdf" class="btn secondary" download aria-label="Télécharger le CV" data-i18n="hero.cv">Télécharger le CV</a>
+          <a href="#contact" class="btn secondary" data-i18n="hero.contact">Me contacter</a>
         </div>
-        <div class="availability"><span></span> Disponible à partir du 21 décembre 2026</div>
+        <div class="availability"><span></span> <span data-i18n="hero.available">Disponible à partir du 21 décembre 2026</span></div>
       </div>
       <div class="hero-card reveal delay-1">
         <div class="terminal-top"><span></span><span></span><span></span><code>ulric@portfolio:~</code></div>
@@ -49,71 +49,64 @@
           <span class="cursor">▌</span>
         </div>
       </div>
-
     </section>
 
-    <!-- À propos -->
     <section id="about" class="section reveal split">
       <div class="section-heading">
-        <h2><span>À propos</span></h2>
-        <p>Étudiant en Licence 3 SIO, spécialisation Génie Logiciel à ESMIA Innovation, je développe des solutions web et mobiles. Rigoureux, autonome et curieux, je cherche à contribuer à des projets concrets tout en approfondissant mes compétences techniques.</p>
+        <h2><span data-i18n="about.title">À propos</span></h2>
+        <p data-i18n="about.text">Étudiant en Licence 3 SIO, spécialisation Génie Logiciel à ESMIA Innovation, je développe des solutions web et mobiles. Rigoureux, autonome et curieux, je cherche à contribuer à des projets concrets tout en approfondissant mes compétences techniques.</p>
       </div>
     </section>
 
-    <!-- Projets -->
     <section id="projects" class="section reveal">
       <div class="section-heading centered">
-        <h2><span>Projets</span></h2>
-        <p>Réalisations académiques et expériences associées</p>
+        <h2><span data-i18n="projects.title">Projets</span></h2>
+        <p data-i18n="projects.subtitle">Réalisations académiques et expériences associées</p>
       </div>
       <div class="projects-grid">
-        <div class="project-card"><span class="tag">React / Python</span><h3>Coopératives de transport</h3><p>React, React Native, Python, PostgreSQL</p></div>
-        <div class="project-card"><span class="tag">PHP / MySQL</span><h3>Site de vote étudiant</h3><p>PHP, MySQL, HTML/CSS, JavaScript</p></div>
-        <div class="project-card"><span class="tag">Hackathon</span><h3>Système médical de gestion du stress</h3><p>Python, React</p></div>
-        <div class="project-card"><span class="tag">Java / JSP</span><h3>Gestion de parking</h3><p>Réservation, prise de parking, paiement simulé</p></div>
-        <div class="project-card"><span class="tag">Java / JSP</span><h3>Gestion textile</h3><p>Commande, file, expédition</p></div>
-        <div class="project-card"><span class="tag">Nginx / React</span><h3>Réservation d’hôtel</h3><p>Nginx, Python, React</p></div>
-        <div class="project-card"><span class="tag">React</span><h3>Portfolio personnel</h3><p>React, CSS, GitHub Pages</p></div>
+        <div class="project-card"><span class="tag" data-i18n="projects.card1.tag">React / Python</span><h3 data-i18n="projects.card1.title">Coopératives de transport</h3><p data-i18n="projects.card1.text">React, React Native, Python, PostgreSQL</p></div>
+        <div class="project-card"><span class="tag" data-i18n="projects.card2.tag">PHP / MySQL</span><h3 data-i18n="projects.card2.title">Site de vote étudiant</h3><p data-i18n="projects.card2.text">PHP, MySQL, HTML/CSS, JavaScript</p></div>
+        <div class="project-card"><span class="tag" data-i18n="projects.card3.tag">Hackathon</span><h3 data-i18n="projects.card3.title">Système médical de gestion du stress</h3><p data-i18n="projects.card3.text">Python, React</p></div>
+        <div class="project-card"><span class="tag" data-i18n="projects.card4.tag">Java / JSP</span><h3 data-i18n="projects.card4.title">Gestion de parking</h3><p data-i18n="projects.card4.text">Réservation, prise de parking, paiement simulé</p></div>
+        <div class="project-card"><span class="tag" data-i18n="projects.card5.tag">Java / JSP</span><h3 data-i18n="projects.card5.title">Gestion textile</h3><p data-i18n="projects.card5.text">Commande, file, expédition</p></div>
+        <div class="project-card"><span class="tag" data-i18n="projects.card6.tag">Nginx / React</span><h3 data-i18n="projects.card6.title">Réservation d’hôtel</h3><p data-i18n="projects.card6.text">Nginx, Python, React</p></div>
+        <div class="project-card"><span class="tag" data-i18n="projects.card7.tag">React</span><h3 data-i18n="projects.card7.title">Portfolio personnel</h3><p data-i18n="projects.card7.text">React, CSS, GitHub Pages</p></div>
       </div>
       <div class="projects-actions">
-        <button type="button" class="btn secondary" id="projectsToggle" aria-expanded="false">Voir tous les projets</button>
+        <button type="button" class="btn secondary" id="projectsToggle" aria-expanded="false" data-i18n="projects.toggle.show">Voir tous les projets</button>
       </div>
     </section>
 
-    <!-- Compétences -->
     <section id="skills" class="section reveal skills-section">
       <div class="section-heading">
-        <h2><span>Compétences</span></h2>
-        <p>Langages, frameworks, bases de données, méthodes et outils</p>
+        <h2><span data-i18n="skills.title">Compétences</span></h2>
+        <p data-i18n="skills.subtitle">Langages, frameworks, bases de données, méthodes et outils</p>
       </div>
       <div class="skills-layout">
         <div class="skill-panel">
-          <h3>Langages</h3>
+          <h3 data-i18n="skills.languages">Langages</h3>
           <div class="skill-row"><span>HTML5 / CSS3</span><span>JavaScript</span><span>PHP</span><span>C</span><span>Java</span><span>Python</span></div>
         </div>
         <div class="skill-panel">
-          <h3>Frameworks</h3>
+          <h3 data-i18n="skills.frameworks">Frameworks</h3>
           <div class="skill-row"><span>React</span><span>React Native</span><span>Angular</span><span>FastAPI</span><span>Django</span><span>Spring Boot</span><span>Laravel</span></div>
         </div>
         <div class="skill-panel">
-          <h3>Bases de données</h3>
-          <div class="skill-row"><span>MySQL</span><span>PostgreSQL</span><span>SQL</span><span>SQLite</span><span>Conception relationnelle</span></div>
+          <h3 data-i18n="skills.databases">Bases de données</h3>
+          <div class="skill-row"><span>MySQL</span><span>PostgreSQL</span><span>SQL</span><span>SQLite</span><span data-i18n="skills.relationalDesign">Conception relationnelle</span></div>
         </div>
         <div class="skill-panel">
-          <h3>Outils</h3>
+          <h3 data-i18n="skills.tools">Outils</h3>
           <div class="skill-row"><span>VS Code</span><span>Eclipse</span><span>Android Studio</span><span>Git / GitHub</span><span>WAMP</span><span>Docker</span><span>VirtualBox</span><span>Linux</span></div>
         </div>
-        <div class="skill-panel"><h4>Méthodes &amp; soft skills</h4><div class="skill-row"><span>Autonomie</span><span>Travail d’équipe</span><span>Esprit d’analyse</span><span>Calme</span><span>Résolution de problèmes</span><span>Adaptabilité</span><span>Organisation</span><span>Communication</span><span>Patience</span></div></div>
-        </div>
-
+        <div class="skill-panel"><h4 data-i18n="skills.softSkills">Méthodes &amp; soft skills</h4><div class="skill-row"><span data-i18n="skills.autonomy">Autonomie</span><span data-i18n="skills.teamwork">Travail d’équipe</span><span data-i18n="skills.analysis">Esprit d’analyse</span><span data-i18n="skills.calm">Calme</span><span data-i18n="skills.problemSolving">Résolution de problèmes</span><span data-i18n="skills.adaptability">Adaptabilité</span><span data-i18n="skills.organisation">Organisation</span><span data-i18n="skills.communication">Communication</span><span data-i18n="skills.patience">Patience</span></div></div>
       </div>
     </section>
 
-    <!-- Contact -->
     <section id="contact" class="section reveal contact-section">
       <div class="section-heading">
-        <h2><span>Contact</span></h2>
-        <p>Envoyez-moi un message ou retrouvez-moi sur LinkedIn</p>
+        <h2><span data-i18n="contact.title">Contact</span></h2>
+        <p data-i18n="contact.subtitle">Envoyez-moi un message ou retrouvez-moi sur LinkedIn</p>
       </div>
       <div class="contact-details">
         <p>Email : <a href="mailto:ulricrandrianiaina@gmail.com">ulricrandrianiaina@gmail.com</a></p>
@@ -121,34 +114,42 @@
         <p>GitHub : <a href="https://github.com/Ulric-R" target="_blank">Ulric-R</a></p>
       </div>
       <form id="contactForm" class="contact-form" novalidate>
-        <label>Nom<input type="text" name="name" placeholder="Votre nom" required></label>
-        <label>Email<input type="email" name="email" placeholder="votre@email.com" required></label>
-        <label>Message<textarea name="message" rows="4" placeholder="Décrivez votre projet ou votre message..." required></textarea></label>
-        <button id="submitBtn" type="submit" class="btn primary">Envoyer</button>
+        <label><span data-i18n="contact.name">Nom</span><input type="text" name="name" data-i18n-placeholder="contact.namePlaceholder" placeholder="Votre nom" required></label>
+        <label><span data-i18n="contact.email">Email</span><input type="email" name="email" data-i18n-placeholder="contact.emailPlaceholder" placeholder="votre@email.com" required></label>
+        <label><span data-i18n="contact.message">Message</span><textarea name="message" rows="4" data-i18n-placeholder="contact.messagePlaceholder" placeholder="Décrivez votre projet ou votre message..." required></textarea></label>
+        <button id="submitBtn" type="submit" class="btn primary" data-i18n="contact.send">Envoyer</button>
         <p id="formStatus" class="form-status" aria-live="polite"></p>
       </form>
     </section>
 
     <section id="extras" class="section extras">
-      <div class="extra-card reveal"><p class="eyebrow"><H4>Langues</H4></p><h3>Communication</h3><p><b>Malagasy</b> — Native<br><b>Français</b> — B2 (DELF)<br><b>Anglais</b> — Intermédiaire<br><b>Espagnol</b> — Débutant</p></div>
-      <div class="extra-card reveal delay-1"><p class="eyebrow">Mini-lab</p><h3>Pierre · Feuille · Ciseaux</h3><p>Une petite zone interactive pour rappeler que coder, c'est aussi expérimenter.</p><button class="btn primary" id="gameStart">Lancer une partie</button></div>
+      <div class="extra-card reveal">
+        <h4 class="eyebrow" data-i18n="extras.languagesTitle">Langues</h4>
+        <h3 data-i18n="extras.communication">Communication</h3>
+        <p><b data-i18n="extras.malagasy">Malagasy</b> <span data-i18n="extras.native">— Native</span><br><b data-i18n="extras.french">Français</b> <span data-i18n="extras.levelB2">— B2 (DELF)</span><br><b data-i18n="extras.english">Anglais</b> <span data-i18n="extras.intermediate">— Intermédiaire</span><br><b data-i18n="extras.spanish">Espagnol</b> <span data-i18n="extras.beginner">— Débutant</span></p>
+      </div>
+      <div class="extra-card reveal delay-1">
+        <p class="eyebrow" data-i18n="extras.miniLab">Mini-lab</p>
+        <h3 data-i18n="extras.gameTitle">Pierre · Feuille · Ciseaux</h3>
+        <p data-i18n="extras.gameText">Une petite zone interactive pour rappeler que coder, c'est aussi expérimenter.</p>
+        <button class="btn primary" id="gameStart" data-i18n="extras.gameStart">Lancer une partie</button>
+      </div>
     </section>
 
     <section id="game" class="section game-section hidden">
       <div class="game-card reveal">
-        <div><p class="eyebrow">Mini-jeu</p><h2>3 manches. Que le meilleur gagne.</h2></div>
+        <div><p class="eyebrow" data-i18n="game.eyebrow">Mini-jeu</p><h2 data-i18n="game.title">3 manches. Que le meilleur gagne.</h2></div>
         <div class="game-score"><span id="playerScore">0</span><small>:</small><span id="computerScore">0</span></div>
         <div class="choices">
-          <button data-choice="rock">✊<span>Pierre</span></button>
-          <button data-choice="paper">✋<span>Feuille</span></button>
-          <button data-choice="scissors">✌️<span>Ciseaux</span></button>
+          <button data-choice="rock">✊<span data-i18n="game.rock">Pierre</span></button>
+          <button data-choice="paper">✋<span data-i18n="game.paper">Feuille</span></button>
+          <button data-choice="scissors">✌️<span data-i18n="game.scissors">Ciseaux</span></button>
         </div>
-        <p id="gameMessage">Choisis ton coup.</p>
-        <button class="btn secondary" id="gameReset">Recommencer</button>
-        <button class="btn secondary" id="gameClose">Fermer</button>
+        <p id="gameMessage" data-i18n="game.chooseMove">Choisis ton coup.</p>
+        <button class="btn secondary" id="gameReset" data-i18n="game.reset">Recommencer</button>
+        <button class="btn secondary" id="gameClose" data-i18n="game.close">Fermer</button>
       </div>
     </section>
-
   </main>
 
   <footer class="footer">
