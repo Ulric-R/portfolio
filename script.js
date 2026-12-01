@@ -31,29 +31,44 @@ const translations = {
       subtitle: "Réalisations académiques et expériences associées",
       toggle: { show: "Voir tous les projets", hide: "Voir moins de projets" },
       card1: {
-        tag: "Python / Angular",
-        title: "Hackathon Fanilo",
-        text: "Système de vérification d’informations pour les journalistes — marathon de 48 heures.",
+        tag: "React / React Native / Python / PostgreSQL + PostGIS",
+        title: "Coopératives de transport",
+        text: "Système de gestion des coopératives : réservation, suivi, notifications et données géographiques.",
       },
       card2: {
-        tag: "FastAPI / React Native",
-        title: "Gestion des coopératives de transport",
-        text: "Solution web et mobile pour plus de 10 coopératives, avec React, PostgreSQL et PostGIS.",
+        tag: "PHP / MySQL",
+        title: "Site de vote étudiant",
+        text: "Plateforme de vote développée avec PHP, MySQL, HTML/CSS et JavaScript.",
       },
       card3: {
-        tag: "Hackathon interne",
-        title: "Prototype collaboratif sur 36 heures",
-        text: "Équipe pluridisciplinaire de 5 personnes — Python, React, React Native et SQLite.",
+        tag: "Python / React / React Native / SQLite",
+        title: "Système médical de gestion du stress — Hackathon interne",
+        text: "Chatbot, mini-jeu et diagnostic au sein d’une équipe pluridisciplinaire.",
       },
       card4: {
-        tag: "Projet transversal L1",
-        title: "Application web en équipe",
-        text: "Conception et réalisation collaborative en PHP et MySQL, puis soutenance devant un public.",
+        tag: "Java / JSP",
+        title: "Gestion de parking",
+        text: "Réservation, prise de parking et paiement simulé.",
       },
       card5: {
-        tag: "Projet personnel",
+        tag: "Java / JSP",
+        title: "Gestion textile",
+        text: "Gestion des commandes, de la file d’attente et des expéditions.",
+      },
+      card6: {
+        tag: "Nginx / React",
+        title: "Réservation d’hôtel",
+        text: "Application de réservation avec Nginx, Python et React.",
+      },
+      card7: {
+        tag: "JavaScript",
         title: "Portfolio personnel",
-        text: "Portfolio responsive bilingue avec animations et mini-jeu interactif.",
+        text: "Portfolio responsive bilingue réalisé en HTML, CSS et JavaScript.",
+      },
+      card8: {
+        tag: "Python / FastAPI / Angular / Java / Kotlin / PostgreSQL",
+        title: "Hoe Aona ? — Hackathon Fanilo",
+        text: "Système de vérification d’informations destiné aux journalistes.",
       },
     },
     skills: {
@@ -150,7 +165,7 @@ const translations = {
       },
       bac: {
         title: "Baccalauréat série D",
-        text: "Cours Educatif ACCEM · Mention passable.",
+        text: "Cours Educatif ACCEM ·",
       },
     },
     experiences: {
@@ -206,29 +221,44 @@ const translations = {
       subtitle: "Academic work and professional experiences",
       toggle: { show: "View all projects", hide: "View fewer projects" },
       card1: {
-        tag: "Python / Angular",
-        title: "Fanilo Hackathon",
-        text: "Information verification system for journalists — 48-hour coding marathon.",
+        tag: "React / React Native / Python / PostgreSQL + PostGIS",
+        title: "Transport cooperatives",
+        text: "Cooperative management system with booking, tracking, notifications and geographic data.",
       },
       card2: {
-        tag: "FastAPI / React Native",
-        title: "Transport cooperative management",
-        text: "Web and mobile solution for more than 10 cooperatives, using React, PostgreSQL and PostGIS.",
+        tag: "PHP / MySQL",
+        title: "Student voting website",
+        text: "Voting platform built with PHP, MySQL, HTML/CSS and JavaScript.",
       },
       card3: {
-        tag: "Internal hackathon",
-        title: "36-hour collaborative prototype",
-        text: "Multidisciplinary team of 5 people — Python, React, React Native and SQLite.",
+        tag: "Python / React / React Native / SQLite",
+        title: "Stress management medical system — Internal hackathon",
+        text: "Chatbot, mini-game and diagnostic features developed with a multidisciplinary team.",
       },
       card4: {
-        tag: "Year 1 transversal project",
-        title: "Team web application",
-        text: "Collaborative design and development in PHP and MySQL, followed by a public presentation.",
+        tag: "Java / JSP",
+        title: "Parking management",
+        text: "Reservation, parking access and simulated payment.",
       },
       card5: {
-        tag: "Personal project",
+        tag: "Java / JSP",
+        title: "Textile management",
+        text: "Management of orders, queues and shipments.",
+      },
+      card6: {
+        tag: "Nginx / React",
+        title: "Hotel booking",
+        text: "Booking application developed with Nginx, Python and React.",
+      },
+      card7: {
+        tag: "JavaScript",
         title: "Personal portfolio",
-        text: "Responsive bilingual portfolio with animations and an interactive mini-game.",
+        text: "Responsive bilingual portfolio built with HTML, CSS and JavaScript.",
+      },
+      card8: {
+        tag: "Python / FastAPI / Angular / Java / Kotlin / PostgreSQL",
+        title: "Hoe Aona? — Fanilo Hackathon",
+        text: "Information verification system for journalists.",
       },
     },
     skills: {
@@ -472,16 +502,23 @@ const createParticles = () => {
 
   const fragment = document.createDocumentFragment();
 
-  for (let index = 0; index < 18; index += 1) {
+  for (let index = 0; index < 32; index += 1) {
     const particle = document.createElement("span");
     particle.className = "particle";
     particle.style.setProperty("--left", `${Math.random() * 100}`);
     particle.style.setProperty("--top", `${Math.random() * 100}`);
     particle.style.setProperty(
       "--size",
-      `${(Math.random() * 10 + 6).toFixed(2)}px`,
+      `${(Math.random() * 8 + 2).toFixed(2)}px`,
     );
-    particle.style.animationDelay = `${(Math.random() * 12).toFixed(2)}s`;
+    particle.style.setProperty(
+      "--particle-duration",
+      `${(Math.random() * 10 + 8).toFixed(2)}s`,
+    );
+    particle.style.setProperty(
+      "--particle-delay",
+      `${(Math.random() * -18).toFixed(2)}s`,
+    );
     fragment.appendChild(particle);
   }
 

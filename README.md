@@ -10,11 +10,14 @@ Portfolio web étudiant L3 SIO (Génie Logiciel) présentant mes projets académ
 
 ## Projets inclus
 
-- Hackathon Fanilo — système de vérification d’informations (Python, FastAPI, Angular, Java/Kotlin, PostgreSQL)
-- Projet transversal L2 — gestion des coopératives de transport (FastAPI, React, React Native, PostgreSQL/PostGIS)
-- Hackathon interne — prototype collaboratif sur 36 heures (Python, React, React Native, SQLite)
-- Projet transversal L1 — application web collaborative (PHP, MySQL)
-- Portfolio personnel bilingue (HTML, CSS, JavaScript)
+- Coopératives de transport — React, React Native, Python, PostgreSQL/PostGIS
+- Site de vote étudiant — PHP, MySQL, HTML/CSS, JavaScript
+- Système médical de gestion du stress — Python, React, React Native, SQLite
+- Gestion de parking — Java, JSP
+- Gestion textile — Java, JSP
+- Réservation d’hôtel — Nginx, Python, React
+- Portfolio personnel — HTML, CSS, JavaScript
+- Hackathon Fanilo — Python, FastAPI, Angular, Java, Kotlin, PostgreSQL
 
 ## Autres contenus
 
