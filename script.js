@@ -8,6 +8,8 @@ const translations = {
     nav: {
       about: "À propos",
       projects: "Projets",
+      education: "Formation",
+      experiences: "Expériences",
       skills: "Compétences",
       contact: "Contact",
     },
@@ -29,39 +31,29 @@ const translations = {
       subtitle: "Réalisations académiques et expériences associées",
       toggle: { show: "Voir tous les projets", hide: "Voir moins de projets" },
       card1: {
-        tag: "React / Python",
-        title: "Coopératives de transport",
-        text: "React, React Native, Python, PostgreSQL",
+        tag: "Python / Angular",
+        title: "Hackathon Fanilo",
+        text: "Système de vérification d’informations pour les journalistes — marathon de 48 heures.",
       },
       card2: {
-        tag: "PHP / MySQL",
-        title: "Site de vote étudiant",
-        text: "PHP, MySQL, HTML/CSS, JavaScript",
+        tag: "FastAPI / React Native",
+        title: "Gestion des coopératives de transport",
+        text: "Solution web et mobile pour plus de 10 coopératives, avec React, PostgreSQL et PostGIS.",
       },
       card3: {
-        tag: "Hackathon",
-        title: "Système médical de gestion du stress",
-        text: "Python, React",
+        tag: "Hackathon interne",
+        title: "Prototype collaboratif sur 36 heures",
+        text: "Équipe pluridisciplinaire de 5 personnes — Python, React, React Native et SQLite.",
       },
       card4: {
-        tag: "Java / JSP",
-        title: "Gestion de parking",
-        text: "Réservation, prise de parking, paiement simulé",
+        tag: "Projet transversal L1",
+        title: "Application web en équipe",
+        text: "Conception et réalisation collaborative en PHP et MySQL, puis soutenance devant un public.",
       },
       card5: {
-        tag: "Java / JSP",
-        title: "Gestion textile",
-        text: "Commande, file, expédition",
-      },
-      card6: {
-        tag: "Nginx / React",
-        title: "Réservation d’hôtel",
-        text: "Nginx, Python, React",
-      },
-      card7: {
-        tag: "React",
+        tag: "Projet personnel",
         title: "Portfolio personnel",
-        text: "React, CSS, GitHub Pages",
+        text: "Portfolio responsive bilingue avec animations et mini-jeu interactif.",
       },
     },
     skills: {
@@ -82,6 +74,9 @@ const translations = {
       organisation: "Organisation",
       communication: "Communication",
       patience: "Patience",
+      methods: "Méthodes & conception",
+      agile: "Méthode Agile",
+      curiosity: "Curiosité",
     },
     contact: {
       title: "Contact",
@@ -138,11 +133,58 @@ const translations = {
       reset: "Recommencer",
       close: "Fermer",
     },
+    education: {
+      title: "Formation",
+      subtitle: "Mon parcours académique en informatique",
+      l3: {
+        title: "Licence 3 — SIO, spécialisation Génie Logiciel",
+        text: "ESMIA Innovation · Développement d’applications, conception de solutions et projets en génie logiciel.",
+      },
+      l2: {
+        title: "Licence 2 — SIO, tronc commun",
+        text: "Structures de données avancées, Python et programmation orientée objet avancée.",
+      },
+      l1: {
+        title: "Licence 1 — SIO, tronc commun",
+        text: "Langage C, PHP et méthode Merise.",
+      },
+      bac: {
+        title: "Baccalauréat série D",
+        text: "Cours Educatif ACCEM · Mention passable.",
+      },
+    },
+    experiences: {
+      title: "Ateliers & expériences",
+      subtitle:
+        "Développement professionnel et découverte du secteur numérique",
+      cv: {
+        tag: "Carrière",
+        title: "CV & lettre de motivation",
+        text: "Atelier de recherche de stage : optimisation professionnelle du CV et structuration d’une lettre.",
+      },
+      ai: {
+        tag: "Intelligence artificielle",
+        title: "Automatisation par l’IA",
+        text: "Découverte des usages de l’IA pour automatiser les tâches et optimiser les processus.",
+      },
+      math: {
+        tag: "IA & mathématiques",
+        title: "Fondements mathématiques de l’IA",
+        text: "Introduction aux vecteurs, matrices, fonctions, probabilités et modèles d’apprentissage automatique.",
+      },
+      visit: {
+        tag: "Découverte professionnelle",
+        title: "Visite — Orange Digital Center",
+        text: "Découverte de l’environnement professionnel, des métiers du numérique et de son écosystème.",
+      },
+    },
   },
   en: {
     nav: {
       about: "About",
       projects: "Projects",
+      education: "Education",
+      experiences: "Experience",
       skills: "Skills",
       contact: "Contact",
     },
@@ -161,42 +203,32 @@ const translations = {
     },
     projects: {
       title: "Projects",
-      subtitle: "Academic work and related experiences",
+      subtitle: "Academic work and professional experiences",
       toggle: { show: "View all projects", hide: "View fewer projects" },
       card1: {
-        tag: "React / Python",
-        title: "Transport cooperatives",
-        text: "React, React Native, Python, PostgreSQL",
+        tag: "Python / Angular",
+        title: "Fanilo Hackathon",
+        text: "Information verification system for journalists — 48-hour coding marathon.",
       },
       card2: {
-        tag: "PHP / MySQL",
-        title: "Student voting website",
-        text: "PHP, MySQL, HTML/CSS, JavaScript",
+        tag: "FastAPI / React Native",
+        title: "Transport cooperative management",
+        text: "Web and mobile solution for more than 10 cooperatives, using React, PostgreSQL and PostGIS.",
       },
       card3: {
-        tag: "Hackathon",
-        title: "Stress management medical system",
-        text: "Python, React",
+        tag: "Internal hackathon",
+        title: "36-hour collaborative prototype",
+        text: "Multidisciplinary team of 5 people — Python, React, React Native and SQLite.",
       },
       card4: {
-        tag: "Java / JSP",
-        title: "Parking management",
-        text: "Reservation, parking access, simulated payment",
+        tag: "Year 1 transversal project",
+        title: "Team web application",
+        text: "Collaborative design and development in PHP and MySQL, followed by a public presentation.",
       },
       card5: {
-        tag: "Java / JSP",
-        title: "Textile management",
-        text: "Orders, queue, shipping",
-      },
-      card6: {
-        tag: "Nginx / React",
-        title: "Hotel booking",
-        text: "Nginx, Python, React",
-      },
-      card7: {
-        tag: "React",
+        tag: "Personal project",
         title: "Personal portfolio",
-        text: "React, CSS, GitHub Pages",
+        text: "Responsive bilingual portfolio with animations and an interactive mini-game.",
       },
     },
     skills: {
@@ -217,6 +249,9 @@ const translations = {
       organisation: "Organization",
       communication: "Communication",
       patience: "Patience",
+      methods: "Methods & design",
+      agile: "Agile methodology",
+      curiosity: "Curiosity",
     },
     contact: {
       title: "Contact",
@@ -272,6 +307,50 @@ const translations = {
       finalLose: "The bot wins this round.",
       reset: "Restart",
       close: "Close",
+    },
+    education: {
+      title: "Education",
+      subtitle: "My academic path in computing",
+      l3: {
+        title: "Year 3 — SIO, Software Engineering specialization",
+        text: "ESMIA Innovation · Application development, solution design and software engineering projects.",
+      },
+      l2: {
+        title: "Year 2 — SIO, core curriculum",
+        text: "Advanced data structures, Python and object-oriented programming.",
+      },
+      l1: {
+        title: "Year 1 — SIO, core curriculum",
+        text: "C programming, PHP and Merise methodology.",
+      },
+      bac: {
+        title: "Baccalaureate — Science series D",
+        text: "Cours Educatif ACCEM · Pass grade.",
+      },
+    },
+    experiences: {
+      title: "Workshops & experiences",
+      subtitle: "Professional development and discovery of the digital sector",
+      cv: {
+        tag: "Career",
+        title: "CV & cover letter",
+        text: "Internship workshop: professional CV optimization and cover letter structure.",
+      },
+      ai: {
+        tag: "Artificial intelligence",
+        title: "AI automation",
+        text: "Discovery of AI uses to automate tasks and optimize processes.",
+      },
+      math: {
+        tag: "AI & mathematics",
+        title: "Mathematical foundations of AI",
+        text: "Introduction to vectors, matrices, functions, probabilities and machine learning models.",
+      },
+      visit: {
+        tag: "Professional discovery",
+        title: "Visit — Orange Digital Center",
+        text: "Discovery of the professional environment, digital careers and the technology ecosystem.",
+      },
     },
   },
 };
